@@ -1,47 +1,47 @@
 # NVDA Multi-Timeframe Rule of Thirds
 
-Generated UTC: 2026-11-28T03:42:01.613415+00:00
+Generated UTC: 2026-12-01T03:31:48.137247+00:00
 
 ## 15M
-Open ET: 2026-11-27 13:00 ET
-Close ET: 2026-11-27 13:15 ET
-Low: $149.81
-High: $150.80
-Range: $0.9900
-One third: $0.3300
-Level 1: $150.1400
-Level 2 / Middle: $150.4700
-Level 3 / High average: $150.8000
+Open ET: 2026-11-30 15:45 ET
+Close ET: 2026-11-30 16:00 ET
+Low: $150.87
+High: $153.47
+Range: $2.5970
+One third: $0.8657
+Level 1: $151.7357
+Level 2 / Middle: $152.6013
+Level 3 / High average: $153.4670
 
 ## 30M
-Open ET: 2026-11-27 13:00 ET
-Close ET: 2026-11-27 13:30 ET
-Low: $149.56
-High: $150.80
-Range: $1.2400
-One third: $0.4133
-Level 1: $149.9733
-Level 2 / Middle: $150.3867
-Level 3 / High average: $150.8000
+Open ET: 2026-11-30 15:30 ET
+Close ET: 2026-11-30 16:00 ET
+Low: $150.07
+High: $153.47
+Range: $3.3969
+One third: $1.1323
+Level 1: $151.2024
+Level 2 / Middle: $152.3347
+Level 3 / High average: $153.4670
 
 ## 1H
-Open ET: 2026-11-27 13:00 ET
-Close ET: 2026-11-27 14:00 ET
-Low: $148.50
-High: $150.85
-Range: $2.3500
-One third: $0.7833
-Level 1: $149.2833
-Level 2 / Middle: $150.0667
-Level 3 / High average: $150.8500
+Open ET: 2026-11-30 15:30 ET
+Close ET: 2026-11-30 16:30 ET
+Low: $150.07
+High: $153.47
+Range: $3.3969
+One third: $1.1323
+Level 1: $151.2024
+Level 2 / Middle: $152.3347
+Level 3 / High average: $153.4670
 
 ## 4H
-Open ET: 2026-11-27 09:30 ET
-Close ET: 2026-11-27 13:30 ET
-Low: $145.39
-High: $151.98
-Range: $6.5900
-One third: $2.1967
-Level 1: $147.5867
-Level 2 / Middle: $149.7833
-Level 3 / High average: $151.9800
+Open ET: 2026-11-30 13:30 ET
+Close ET: 2026-11-30 16:00 ET
+Low: $149.81
+High: $153.47
+Range: $3.6570
+One third: $1.2190
+Level 1: $151.0290
+Level 2 / Middle: $152.2480
+Level 3 / High average: $153.4670
